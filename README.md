@@ -1,3 +1,11 @@
-# Wox.Plugin.Template.WASM
+> For developer
 
-Plugin template for wasm plugin
+    Please run `make init` to initialize the project.
+
+# {{.Name}}
+
+## Install
+
+```shell
+wpm install {{.Name}}
+```
