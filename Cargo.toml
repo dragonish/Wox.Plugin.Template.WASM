@@ -9,7 +9,7 @@ name = "plugin"
 crate-type = ["cdylib"]
 
 [dependencies]
-wox-plugin = "0.1.6"
+wox-plugin = "0.1.12"
 
 [profile.release]
 opt-level = "z"
